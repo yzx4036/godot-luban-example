@@ -26,6 +26,18 @@ public partial class ConfigsDetailView : Node
 	    sb.AppendLine(string.Format("{0} {1} {2}", item.Id, item.Name, item.Type));
 
         _info1.Text = sb.ToString();
+
+        sb = new StringBuilder("列表表中所有记录：\n");
+        foreach (var it in gameMain.Tables.TbExampleList.DataList) 
+        {
+            sb.AppendLine(string.Format("{0} {1} {2} {3}岁 {4}", it.Name, it.Race, it.Occupation, it.Age, it.Origin));
+        }
+
+        sb.AppendLine("\n根据下标获取列表表中指定记录：");
+        var item1 = gameMain.Tables.TbExampleList.DataList[3];
+        sb.AppendLine(string.Format("{0} {1} {2} {3}岁 {4}", item1.Name, item1.Race, item1.Occupation, item1.Age, item1.Origin));
+
+        _info2.Text = sb.ToString();
     }
 
 }
