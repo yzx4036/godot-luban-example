@@ -2,10 +2,10 @@ set LUBAN_DLL=..\Luban\Luban.dll
 
 dotnet %LUBAN_DLL% ^
     -t all ^
-    -c gdscript-json ^
-    -d json ^
+    -c cs-bin ^
+    -d bin ^
     --conf .\luban.conf ^
-    -x outputCodeDir=..\..\godot-luban-project\src\configs\tables ^
+    -x outputCodeDir=..\..\godot-luban-project\src\Configs\Tables ^
     -x outputDataDir=..\..\godot-luban-project\assets\configs\tables
 
 pause
