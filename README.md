@@ -2,10 +2,11 @@
 Example of using Luban with Godot 4.x. 在Godot 4.x中使用Luban的简单示例.
 
 Branches:
-- classic: Luban classic
-- next: Luban Next
+- classic: GDScript & Luban classic 
+- next:  GDScript & Luban Next
+- dotnet-next: .NET & Luban Next
 
-classic分支的scriban模板文件(tpl)有部分修改。Next分支暂不支持多维数组。
+classic分支的scriban模板文件(tpl)有部分修改。next分支暂不支持多维数组。dotnet-next分支支持最为完善。
 
 ```
 .
