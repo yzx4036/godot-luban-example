@@ -5,7 +5,9 @@ dotnet %LUBAN_DLL% ^
     -c gdscript-json ^
     -d json ^
     --conf .\luban.conf ^
+    -x compact=1 ^
     -x outputCodeDir=..\..\godot-luban-project\src\configs\tables ^
     -x outputDataDir=..\..\godot-luban-project\assets\configs\tables
+
 
 pause
