@@ -7,33 +7,4 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
-using Luban;
 
-namespace cfg
-{
-public partial class Tables
-{
-    public Examples.TbExampleBasic TbExampleBasic {get; }
-    public Examples.TbExampleAdvance TbExampleAdvance {get; }
-    public Examples.TbExampleSingleton TbExampleSingleton {get; }
-    public Examples.TbExampleList TbExampleList {get; }
-
-    public Tables(System.Func<string, ByteBuf> loader)
-    {
-        TbExampleBasic = new Examples.TbExampleBasic(loader("examples_tbexamplebasic"));
-        TbExampleAdvance = new Examples.TbExampleAdvance(loader("examples_tbexampleadvance"));
-        TbExampleSingleton = new Examples.TbExampleSingleton(loader("examples_tbexamplesingleton"));
-        TbExampleList = new Examples.TbExampleList(loader("examples_tbexamplelist"));
-        ResolveRef();
-    }
-    
-    private void ResolveRef()
-    {
-        TbExampleBasic.ResolveRef(this);
-        TbExampleAdvance.ResolveRef(this);
-        TbExampleSingleton.ResolveRef(this);
-        TbExampleList.ResolveRef(this);
-    }
-}
-
-}

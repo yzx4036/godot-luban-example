@@ -5,4 +5,7 @@
     <RootNamespace>godotlubanproject</RootNamespace>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
   </PropertyGroup>
+  <ItemGroup>
+    <Folder Include="src\Configs\" />
+  </ItemGroup>
 </Project>

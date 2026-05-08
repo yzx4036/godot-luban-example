@@ -7,56 +7,62 @@
 // </auto-generated>
 //------------------------------------------------------------------------------
 
+using System;
+using System.Collections.Concurrent;
 using Luban;
 
 
-namespace cfg
+namespace Y0Studio.Config
 {
-public sealed partial class Reward : Luban.BeanBase
-{
-    public Reward(ByteBuf _buf) 
+    public sealed partial class Reward : Luban.BeanBase
     {
-        ItemId = _buf.ReadInt();
-        Count = _buf.ReadInt();
-        Description = _buf.ReadString();
-    }
+        public Reward(ByteBuf _buf) 
+        {
+            ItemId = _buf.ReadInt();
+            Count = _buf.ReadInt();
+            Description = _buf.ReadString();
 
-    public static Reward DeserializeReward(ByteBuf _buf)
-    {
-        return new Reward(_buf);
-    }
+            PostInit();
+        }
 
-    /// <summary>
-    /// 这是Id
-    /// </summary>
-    public readonly int ItemId;
-    /// <summary>
-    /// 数量
-    /// </summary>
-    public readonly int Count;
-    /// <summary>
-    /// 描述
-    /// </summary>
-    public readonly string Description;
-   
-    public const int __ID__ = -1850459313;
-    public override int GetTypeId() => __ID__;
+        public static Reward DeserializeReward(ByteBuf _buf)
+        {
+            return new Reward(_buf);
+        }
 
-    public  void ResolveRef(Tables tables)
-    {
-        
-        
-        
-    }
+        /// <summary>
+        /// 这是Id
+        /// </summary>
+        public readonly int ItemId;
+        /// <summary>
+        /// 数量
+        /// </summary>
+        public readonly int Count;
+        /// <summary>
+        /// 描述
+        /// </summary>
+        public readonly string Description;
+    
+        public const int __ID__ = -1850459313;
+        public override int GetTypeId() => __ID__;
 
-    public override string ToString()
-    {
-        return "{ "
-        + "itemId:" + ItemId + ","
-        + "count:" + Count + ","
-        + "description:" + Description + ","
-        + "}";
+        public  void ResolveRef(ConcurrentDictionary<Type, IConfigSingleton> tables)
+        {
+
+            PostResolve();
+        }
+
+        public override string ToString()
+        {
+            return "{ "
+            + "itemId:" + ItemId + ","
+            + "count:" + Count + ","
+            + "description:" + Description + ","
+            + "}";
+        }
+
+        partial void PostInit();
+        partial void PostResolve();
     }
 }
 
-}

@@ -9,7 +9,7 @@
 
 
 
-namespace cfg
+namespace Y0Studio.Config
 { 
     /// <summary>
     /// 道具类型
