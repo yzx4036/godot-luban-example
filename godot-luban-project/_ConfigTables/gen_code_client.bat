@@ -5,7 +5,7 @@ set WORKSPACE=%scriptDir%/..\
 
 set LUBAN_DLL=%scriptDir%/Luban\Release\Luban.dll
 set CONF_ROOT=%scriptDir%\Excel
-set OUTPUT_CODE_DIR=%WORKSPACE%\src\Configs\tables
+set OUTPUT_CODE_DIR=%WORKSPACE%\src\Mono\Luban\Configs\AutoGen
 set OUTPUT_DATA_DIR=%WORKSPACE%\assets\configs\tables
 set OUTPUT_JSON_DIR=%scriptDir%\Configs\Json
 set CONFIG_FOLDER=%1

@@ -1,17 +1,17 @@
-[gd_scene load_steps=3 format=3 uid="uid://c3xtfo24bxr5w"]
+[gd_scene format=3 uid="uid://c3xtfo24bxr5w"]
 
-[ext_resource type="Script" path="res://src/ConfigsDetailView.cs" id="2_rwl1f"]
+[ext_resource type="Script" uid="uid://bll7upoojuku3" path="res://src/Mono/ConfigsDetailView.cs" id="2_rwl1f"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_n5ijf"]
 font_size = 22
 shadow_color = Color(0, 0, 0, 0.862745)
 
-[node name="ConfigsDetail" type="Node" node_paths=PackedStringArray("_info1", "_info2")]
+[node name="ConfigsDetail" type="Node" unique_id=1972825857 node_paths=PackedStringArray("_info1", "_info2")]
 script = ExtResource("2_rwl1f")
 _info1 = NodePath("Control/MarginContainer/HBoxContainer/LabelInfo1")
 _info2 = NodePath("Control/MarginContainer/HBoxContainer/LabelInfo2")
 
-[node name="Control" type="Control" parent="."]
+[node name="Control" type="Control" parent="." unique_id=325367879]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -19,7 +19,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MarginContainer" type="MarginContainer" parent="Control"]
+[node name="MarginContainer" type="MarginContainer" parent="Control" unique_id=1400038828]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -31,17 +31,17 @@ theme_override_constants/margin_top = 20
 theme_override_constants/margin_right = 20
 theme_override_constants/margin_bottom = 20
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Control/MarginContainer"]
+[node name="HBoxContainer" type="HBoxContainer" parent="Control/MarginContainer" unique_id=847166157]
 layout_mode = 2
 
-[node name="LabelInfo1" type="Label" parent="Control/MarginContainer/HBoxContainer"]
+[node name="LabelInfo1" type="Label" parent="Control/MarginContainer/HBoxContainer" unique_id=889956620]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 1
 text = "text"
 label_settings = SubResource("LabelSettings_n5ijf")
 
-[node name="LabelInfo2" type="Label" parent="Control/MarginContainer/HBoxContainer"]
+[node name="LabelInfo2" type="Label" parent="Control/MarginContainer/HBoxContainer" unique_id=756047152]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_vertical = 1
